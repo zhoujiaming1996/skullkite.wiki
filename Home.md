@@ -1,1 +1,2 @@
-Welcome to the skullkite wiki!
+提供易百相关的内部手续操作流程
+1、开票
