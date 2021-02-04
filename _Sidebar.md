@@ -23,6 +23,23 @@
 > **
 </details>
 
+<details>
+<summary>2.微信开放平台</summary>
+
+**  > [](https://pay.weixin.qq.com/index.php/extend/mktcreatebatch/createBatch/2)  
+> 小E立项  
+> 新PAAS平台
+> **
+</details>
+
+<details>
+<summary>3.微信公众平台</summary>
+
+**  > []()  
+> 小E立项  
+> 新PAAS平台
+> **
+</details>
 
 
 ###   三、支付宝
