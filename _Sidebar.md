@@ -23,6 +23,12 @@
 > **
 </details>
 
+**  > [定额立减配置](https://pay.weixin.qq.com/index.php/extend/mktcreatebatch/createBatch/2)  
+> 小E立项  
+> 新PAAS平台
+> **
+</details>
+
 ###   三、支付宝
 
 ###   四、翼支付
