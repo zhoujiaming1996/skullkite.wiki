@@ -5,7 +5,7 @@
 <details>
 <summary>1.ERP3.0后台</summary>
 
-**  > [歌帝梵券产品配置](https://github.com/zhoujiaming1996/skullkite/wiki/%E6%98%93%E7%99%BEERP-%E6%AD%8C%E5%B8%9D%E6%A2%B5%E4%BA%A7%E5%93%81%E9%85%8D%E7%BD%AE)  
+> [歌帝梵券产品配置](https://github.com/zhoujiaming1996/skullkite/wiki/%E6%98%93%E7%99%BEERP-%E6%AD%8C%E5%B8%9D%E6%A2%B5%E4%BA%A7%E5%93%81%E9%85%8D%E7%BD%AE)  
 > ERP后台查看微信商户号  
 > 
 > **
