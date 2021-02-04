@@ -35,6 +35,22 @@
 > 新PAAS平台
 > **
 </details>
+<details>
+<summary>5.U8报销系统</summary>
+
+**  > [小E立项后台](http://xiaoe.e-buychina.com/#/home/reportMgr/approvalStatistics)
+> 小E立项  
+> 新PAAS平台
+> **
+</details>
+<details>
+<summary>6.U8开票系统</summary>
+
+**  > [小E立项后台](http://xiaoe.e-buychina.com/#/home/reportMgr/approvalStatistics)
+> 小E立项  
+> 新PAAS平台
+> **
+</details>
 
 ###   二、微信
 
