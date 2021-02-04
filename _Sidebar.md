@@ -15,19 +15,15 @@
 ###   二、微信
 
 <details>
-<summary>1.微信立减金配置</summary>
+<summary>1.微信支付平台</summary>
 
-**  > [定额立减配置](https://pay.weixin.qq.com/index.php/extend/mktcreatebatch/createBatch/2)  
+**  > [](https://pay.weixin.qq.com/index.php/extend/mktcreatebatch/createBatch/2)  
 > 小E立项  
 > 新PAAS平台
 > **
 </details>
 
-**  > [定额立减配置](https://pay.weixin.qq.com/index.php/extend/mktcreatebatch/createBatch/2)  
-> 小E立项  
-> 新PAAS平台
-> **
-</details>
+
 
 ###   三、支付宝
 
