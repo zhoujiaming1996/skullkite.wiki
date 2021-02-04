@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary>1.ERP3.0后台</summary>
+<summary>2.小E</summary>
 
 **  > [小E立项后台](http://xiaoe.e-buychina.com/#/home/reportMgr/approvalStatistics)
 > 小E立项  
@@ -28,7 +28,7 @@
 > **
 </details>
 <details>
-<summary>3.新PAAS后台</summary>
+<summary>4.C8合同管理系统</summary>
 
 **  > [小E立项后台](http://xiaoe.e-buychina.com/#/home/reportMgr/approvalStatistics)
 > 小E立项  
