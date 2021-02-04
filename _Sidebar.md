@@ -57,10 +57,10 @@
 <details>
 <summary>1.微信支付平台</summary>
 
-**  > [](https://pay.weixin.qq.com/index.php/extend/mktcreatebatch/createBatch/2)  
+> [商户号绑定小程序](https://github.com/zhoujiaming1996/skullkite/wiki/%E5%95%86%E6%88%B7%E5%8F%B7%E7%BB%91%E5%AE%9A%E5%B0%8F%E7%A8%8B%E5%BA%8F)  
 > 小E立项  
 > 新PAAS平台
-> **
+> 
 </details>
 
 <details>
